@@ -6,3 +6,4 @@ runtime: node
 registry: image-registry.openshift-image-registry.svc:5000/workflow-test
 namespace: workflow-test
 created: 2026-12-04T10:24:02.700529Z
+deployer: knative
