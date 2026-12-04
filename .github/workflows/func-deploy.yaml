@@ -20,7 +20,8 @@ jobs:
         uses: functions-dev/action@main
         with:
           name: func
-          version: knative-v1.23.3
+          binarySource: https://github.com/openshift/functions/releases/download/v2.0.1-pre1/func-linux-amd64.tar.gz
+          binarySubpath: func
       - name: Deploy function
         env:
           FUNC_BUILDER: s2i
